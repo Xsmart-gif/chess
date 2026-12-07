@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Xboard</title>
+</head>
+<link rel="stylesheet" href="chess.css">
+<body>
+
+  <h1>Chessboard</h1>
+
+  <div id="board">
+    <div class="row 8">
+      <div class="square white"><img src="pieces/bR.svg" alt="Black Rook"></div>
+      <div class="square black"><img src="pieces/bN.svg" alt="Black Knight"></div>
+      <div class="square white"><img src="pieces/bB.svg" alt="Black Bishop"></div>
+      <div class="square black"><img src="pieces/bQ.svg" alt="Black Queen"></div>
+      <div class="square white"><img src="pieces/bK.svg" alt="Black King"></div>
+      <div class="square black"><img src="pieces/bB.svg" alt="Black Bishop"></div>
+      <div class="square white"><img src="pieces/bN.svg" alt="Black Knight"></div>
+      <div class="square black"><img src="pieces/bR.svg" alt="Black Rook"></div>
+    </div>
+    <div class="row 7">
+      <div class="square black"><img src="pieces/bP.svg" alt="Black Pawn"></div>
+      <div class="square white"><img src="pieces/bP.svg" alt="Black Pawn"></div>
+      <div class="square black"><img src="pieces/bP.svg" alt="Black Pawn"></div>
+      <div class="square white"><img src="pieces/bP.svg" alt="Black Pawn"></div>
+      <div class="square black"><img src="pieces/bP.svg" alt="Black Pawn"></div>
+      <div class="square white"><img src="pieces/bP.svg" alt="Black Pawn"></div>
+      <div class="square black"><img src="pieces/bP.svg" alt="Black Pawn"></div>
+      <div class="square white"><img src="pieces/bP.svg" alt="Black Pawn"></div>
+    </div>
+    <div class="row 6">
+      <div class="square white"></div>
+      <div class="square black"></div>
+      <div class="square white"></div>
+      <div class="square black"></div>
+      <div class="square white"></div>
+      <div class="square black"></div>
+      <div class="square white"></div>
+      <div class="square black"></div>
+    </div>
+    <div class="row 5">
+      <div class="square black"></div>
+      <div class="square white"></div>
+      <div class="square black"></div>
+      <div class="square white"></div>
+      <div class="square black"></div>
+      <div class="square white"></div>
+      <div class="square black"></div>
+      <div class="square white"></div>
+    </div>
+    <div class="row 4">
+      <div class="square white"></div>
+      <div class="square black"></div>
+      <div class="square white"></div>
+      <div class="square black"></div>
+      <div class="square white"></div>
+      <div class="square black"></div>
+      <div class="square white"></div>
+      <div class="square black"></div>
+    </div>
+    <div class="row 3">
+      <div class="square black"></div>
+      <div class="square white"></div>
+      <div class="square black"></div>
+      <div class="square white"></div>
+      <div class="square black"></div>
+      <div class="square white"></div>
+      <div class="square black"></div>
+      <div class="square white"></div>
+    </div>
+    <div class="row 2">
+      <div class="square white"><img src="pieces/wP.svg" alt="White Pawn"></div>
+      <div class="square black"><img src="pieces/wP.svg" alt="White Pawn"></div>
+      <div class="square white"><img src="pieces/wP.svg" alt="White Pawn"></div>
+      <div class="square black"><img src="pieces/wP.svg" alt="White Pawn"></div>
+      <div class="square white"><img src="pieces/wP.svg" alt="White Pawn"></div>
+      <div class="square black"><img src="pieces/wP.svg" alt="White Pawn"></div>
+      <div class="square white"><img src="pieces/wP.svg" alt="White Pawn"></div>
+      <div class="square black"><img src="pieces/wP.svg" alt="White Pawn"></div>
+    </div>
+    <div class="row 1">
+      <div class="square black"><img src="pieces/wR.svg" alt="White Rook"></div>
+      <div class="square white"><img src="pieces/wN.svg" alt="White Knight"></div>
+      <div class="square black"><img src="pieces/wB.svg" alt="White Bishop"></div>
+      <div class="square white"><img src="pieces/wQ.svg" alt="White Queen"></div>
+      <div class="square black"><img src="pieces/wK.svg" alt="White King"></div>
+      <div class="square white"><img src="pieces/wB.svg" alt="White Bishop"></div>
+      <div class="square black"><img src="pieces/wN.svg" alt="White Knight"></div>
+      <div class="square white"><img src="pieces/wR.svg" alt="White Rook"></div>
+    </div>
+  </div>
+
+  <div id="rules-container">
+    <h2>Basic Chess Rules</h2>
+    
+    <h3>1. Objective of the Game</h3>
+    <p>The main objective in chess is to <b>checkmate</b> your opponent's King. Checkmate happens when a King is under attack and cannot escape capture.</p>
+
+    <h3>2. Piece Movements</h3>
+    <ul>
+      <li><b>Pawn (♙)</b>: Moves forward 1 square (or 2 squares on its first move). Captures 1 square diagonally forward.</li>
+      <li><b>Rook (♖)</b>:Moves any number of squares horizontally or vertically.</li>
+      <li><b>Knight (♘)</b>: Moves in an "L" shape (2 squares in one direction, 1 square perpendicular). It is the only piece that can jump over others.</li>
+      <li><b>Bishop (♗)</b>: Moves any number of squares diagonally.</li>
+      <li><b>Queen (♕)</b>: Moves any number of squares horizontally, vertically, or diagonally.</li>
+      <li><b>King (♔)</b>: Moves 1 square in any direction. Must be kept safe from capture at all times.</li>
+    </ul>
+
+  </div>
+
+</body>
+
+</html>
