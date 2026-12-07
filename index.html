@@ -1,117 +1,90 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f2eee5">
+    <title>Naija Draughts — Good game, good people</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Naija Draughts home">
+          <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="brand-copy"><strong>Naija<span> Draughts</span></strong><small>THE PEOPLE'S GAME</small></span>
+        </a>
+        <button class="new-game" id="new-game" type="button"><span aria-hidden="true">↻</span> New game</button>
+      </header>
 
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Xboard</title>
-</head>
-<link rel="stylesheet" href="chess.css">
-<body>
+      <section class="intro">
+        <div>
+          <p class="eyebrow"><span class="flag-dot"></span> TWO PLAYERS · ONE BOARD</p>
+          <h1>Pull up a chair.<br><span>Make your move.</span></h1>
+        </div>
+        <p class="intro-note">A classic Nigerian draughts match.<br>Take your time. No rush.</p>
+      </section>
 
-  <h1>Chessboard</h1>
+      <section class="game-layout" aria-label="Nigerian draughts game">
+        <aside class="players">
+          <article class="player-card" id="white-card">
+            <div class="piece-preview white" aria-hidden="true"></div>
+            <div class="player-info"><span class="player-label">PLAYER ONE</span><strong>White</strong><small id="white-remaining">20 pieces</small></div>
+            <span class="turn-dot" aria-hidden="true"></span>
+          </article>
+          <article class="player-card" id="black-card">
+            <div class="piece-preview black" aria-hidden="true"></div>
+            <div class="player-info"><span class="player-label">PLAYER TWO</span><strong>Black</strong><small id="black-remaining">20 pieces</small></div>
+            <span class="turn-dot" aria-hidden="true"></span>
+          </article>
+          <div class="rules-note"><span class="rules-icon" aria-hidden="true">✦</span><span><strong>International rules</strong><br>Mandatory captures · Flying kings</span></div>
+        </aside>
 
-  <div id="board">
-    <div class="row 8">
-      <div class="square white"><img src="pieces/bR.svg" alt="Black Rook"></div>
-      <div class="square black"><img src="pieces/bN.svg" alt="Black Knight"></div>
-      <div class="square white"><img src="pieces/bB.svg" alt="Black Bishop"></div>
-      <div class="square black"><img src="pieces/bQ.svg" alt="Black Queen"></div>
-      <div class="square white"><img src="pieces/bK.svg" alt="Black King"></div>
-      <div class="square black"><img src="pieces/bB.svg" alt="Black Bishop"></div>
-      <div class="square white"><img src="pieces/bN.svg" alt="Black Knight"></div>
-      <div class="square black"><img src="pieces/bR.svg" alt="Black Rook"></div>
-    </div>
-    <div class="row 7">
-      <div class="square black"><img src="pieces/bP.svg" alt="Black Pawn"></div>
-      <div class="square white"><img src="pieces/bP.svg" alt="Black Pawn"></div>
-      <div class="square black"><img src="pieces/bP.svg" alt="Black Pawn"></div>
-      <div class="square white"><img src="pieces/bP.svg" alt="Black Pawn"></div>
-      <div class="square black"><img src="pieces/bP.svg" alt="Black Pawn"></div>
-      <div class="square white"><img src="pieces/bP.svg" alt="Black Pawn"></div>
-      <div class="square black"><img src="pieces/bP.svg" alt="Black Pawn"></div>
-      <div class="square white"><img src="pieces/bP.svg" alt="Black Pawn"></div>
-    </div>
-    <div class="row 6">
-      <div class="square white"></div>
-      <div class="square black"></div>
-      <div class="square white"></div>
-      <div class="square black"></div>
-      <div class="square white"></div>
-      <div class="square black"></div>
-      <div class="square white"></div>
-      <div class="square black"></div>
-    </div>
-    <div class="row 5">
-      <div class="square black"></div>
-      <div class="square white"></div>
-      <div class="square black"></div>
-      <div class="square white"></div>
-      <div class="square black"></div>
-      <div class="square white"></div>
-      <div class="square black"></div>
-      <div class="square white"></div>
-    </div>
-    <div class="row 4">
-      <div class="square white"></div>
-      <div class="square black"></div>
-      <div class="square white"></div>
-      <div class="square black"></div>
-      <div class="square white"></div>
-      <div class="square black"></div>
-      <div class="square white"></div>
-      <div class="square black"></div>
-    </div>
-    <div class="row 3">
-      <div class="square black"></div>
-      <div class="square white"></div>
-      <div class="square black"></div>
-      <div class="square white"></div>
-      <div class="square black"></div>
-      <div class="square white"></div>
-      <div class="square black"></div>
-      <div class="square white"></div>
-    </div>
-    <div class="row 2">
-      <div class="square white"><img src="pieces/wP.svg" alt="White Pawn"></div>
-      <div class="square black"><img src="pieces/wP.svg" alt="White Pawn"></div>
-      <div class="square white"><img src="pieces/wP.svg" alt="White Pawn"></div>
-      <div class="square black"><img src="pieces/wP.svg" alt="White Pawn"></div>
-      <div class="square white"><img src="pieces/wP.svg" alt="White Pawn"></div>
-      <div class="square black"><img src="pieces/wP.svg" alt="White Pawn"></div>
-      <div class="square white"><img src="pieces/wP.svg" alt="White Pawn"></div>
-      <div class="square black"><img src="pieces/wP.svg" alt="White Pawn"></div>
-    </div>
-    <div class="row 1">
-      <div class="square black"><img src="pieces/wR.svg" alt="White Rook"></div>
-      <div class="square white"><img src="pieces/wN.svg" alt="White Knight"></div>
-      <div class="square black"><img src="pieces/wB.svg" alt="White Bishop"></div>
-      <div class="square white"><img src="pieces/wQ.svg" alt="White Queen"></div>
-      <div class="square black"><img src="pieces/wK.svg" alt="White King"></div>
-      <div class="square white"><img src="pieces/wB.svg" alt="White Bishop"></div>
-      <div class="square black"><img src="pieces/wN.svg" alt="White Knight"></div>
-      <div class="square white"><img src="pieces/wR.svg" alt="White Rook"></div>
-    </div>
-  </div>
+        <section class="board-wrap" aria-label="Game board">
+          <div class="board-heading">
+            <span class="board-status-dot" id="board-status-dot"></span>
+            <span class="status" id="status" aria-live="polite">White to move</span>
+            <span class="game-format">10 × 10</span>
+          </div>
+          <div class="board-shell">
+            <div class="column-labels" id="top-labels" aria-hidden="true"></div>
+            <div class="row-labels" id="left-labels" aria-hidden="true"></div>
+            <div class="board" id="board" role="grid" aria-label="10 by 10 draughts board"></div>
+            <div class="row-labels" id="right-labels" aria-hidden="true"></div>
+            <div class="column-labels" id="bottom-labels" aria-hidden="true"></div>
+          </div>
+          <p class="board-hint" id="board-hint">Tap or drag a piece to see its moves.</p>
+        </section>
 
-  <div id="rules-container">
-    <h2>Basic Chess Rules</h2>
-    
-    <h3>1. Objective of the Game</h3>
-    <p>The main objective in chess is to <b>checkmate</b> your opponent's King. Checkmate happens when a King is under attack and cannot escape capture.</p>
+        <aside class="score-panel">
+          <div class="score-heading"><span class="eyebrow">THE TALLY</span><strong>Pieces captured</strong></div>
+          <div class="captured-row">
+            <div class="captured-piece white" aria-hidden="true"></div>
+            <span id="white-captured">0</span>
+            <span class="captured-label">White taken</span>
+          </div>
+          <div class="captured-row">
+            <div class="captured-piece black" aria-hidden="true"></div>
+            <span id="black-captured">0</span>
+            <span class="captured-label">Black taken</span>
+          </div>
+          <div class="score-divider"></div>
+          <p class="score-footnote">Last player standing<br>takes the bragging rights.</p>
+          <button class="mobile-new-game" id="mobile-new-game" type="button">↻ Start a new game</button>
+        </aside>
+      </section>
+      <footer class="page-footer"><span>MADE FOR TWO, BEST PLAYED TOGETHER</span><span>FROM LAGOS WITH LOVE <b>✳</b></span></footer>
+    </main>
 
-    <h3>2. Piece Movements</h3>
-    <ul>
-      <li><b>Pawn (♙)</b>: Moves forward 1 square (or 2 squares on its first move). Captures 1 square diagonally forward.</li>
-      <li><b>Rook (♖)</b>:Moves any number of squares horizontally or vertically.</li>
-      <li><b>Knight (♘)</b>: Moves in an "L" shape (2 squares in one direction, 1 square perpendicular). It is the only piece that can jump over others.</li>
-      <li><b>Bishop (♗)</b>: Moves any number of squares diagonally.</li>
-      <li><b>Queen (♕)</b>: Moves any number of squares horizontally, vertically, or diagonally.</li>
-      <li><b>King (♔)</b>: Moves 1 square in any direction. Must be kept safe from capture at all times.</li>
-    </ul>
-
-  </div>
-
-</body>
-
+    <div class="modal" id="modal" hidden>
+      <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="winner-piece" id="winner-piece" aria-hidden="true"></div>
+        <p class="eyebrow">WHAT A MATCH</p>
+        <h2 id="modal-title">White wins!</h2>
+        <p id="modal-message">The board is yours. Well played.</p>
+        <button id="play-again" type="button">Play again</button>
+      </div>
+    </div>
+  </body>
 </html>
